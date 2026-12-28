@@ -11,9 +11,9 @@ I'm a software engineer. I like hosting things myself, even if it means spending
 ### On my blog
 
 <!-- blog:start -->
+- [LLM Context](<https://kevinheruer.nl/posts/2026/12/28/llm-context/>)
 - [Programming Is Dead](<https://kevinheruer.nl/posts/2026/12/21/programming-is-dead/>)
 - [AI Slop](<https://kevinheruer.nl/posts/2026/12/14/ai-slop/>)
-- [Revolutionizing Graphic Design with Haikei App: A Comprehensive Review](<https://kevinheruer.nl/posts/2023/07/28/revolutionizing-graphic-design-with-haikei-app-a-comprehensive-review/>)
 <!-- blog:end -->
 
 [kevinheruer.nl](https://kevinheruer.nl/)
